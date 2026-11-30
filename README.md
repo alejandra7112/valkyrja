@@ -1,0 +1,2 @@
+# valkyrja
+codigo minisumo
